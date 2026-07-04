@@ -67,4 +67,5 @@ node_modules/
 
 # OS
 .DS_Store
-Thumbs.db
+Thumbs.db.env
+protean-buffer-340207-340207-117c774fdc04.json
